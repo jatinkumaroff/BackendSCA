@@ -1,0 +1,20 @@
+basic app where users can write posts , like twitter
+
+functionalities:
+
+    CREATINF USERS 
+    LOGIN
+    LOGOUT
+    POST CREATION
+    POST LIKE 
+    POST DELETE
+
+
+
+NEW LEARNINGS:>
+
+in a route , if we use if-else  then res.send will work in both , so use "return res.status(123).send("...");
+
+
+after LOGIN, we need to keep user logged in for which we use JWT
+that logic is written under createUser in app.js in register route!

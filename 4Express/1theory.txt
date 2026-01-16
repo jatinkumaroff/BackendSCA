@@ -1,0 +1,5 @@
+EXPRESS: npm package   -> framework (gives flow of a task)
+similarly ANGULAR is a framework
+express.js manages EVERYTHING from receiving a request TO sending a response!!!
+
+but REACT is not a framework as it dont give any flow, it gives us TOOLS and thus is a LIBRARY

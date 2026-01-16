@@ -1,0 +1,41 @@
+initialise a project w npm
+install express
+
+SETTING UP PARSERS FOR from:: 
+        app.use(express.json());
+        app.use(express.urlencoded({extended:true}));
+
+
+SETTING UP EJS FOR EJS PAGES  : like html ,performs calculations on the spot
+    install npm EJS
+    setup ejs as a view engine: app.set('view engine':'ejs');
+
+    VIEW:
+        "views" folder in the main dir will have ejs files and in routing we can use "res.render" instead of "res.send" and write render the ejs files directly on a specific route
+    to perform anything in ejs::    <%=  ____  %>  write in blank the thing to calculate
+
+
+
+SETTING UP STATIC PUBLIC FILES: css, images and js
+    create a folder : public and inside public:
+        images
+        javascripts
+        stylesheets
+
+    code line: app.use(express.static(path.join(__dirname,'public)));
+    tells: for every request => for static files => go to this path
+
+
+    
+DYNAMIC ROUTING
+    dynamic routing => if till a point url is same and just the end part is different
+    lik */username1 , */usernmae2, then in the route(code):
+        /profile/:haha  , now haha is dynamic part(variable)
+        and this will for everything in place of haha
+
+        and to get that variabel : "req.params.haha"
+    how to take data coming from frontend at backend route
+
+
+
+COMPLETE IT BY PRITNING ON THE PAGE ACCORDING TO THE URL

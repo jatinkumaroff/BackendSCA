@@ -1,0 +1,23 @@
+AUTHENTICATION, AUTHORIZATION => COOKIES AND SESSIONS
+
+AUTHENTICATION:= before giving response, checking who the user is ,ie validating user
+
+AUTHORIZATION := checking the permission to perform ceratin task, ie checking authority
+
+
+server har bar bhool jata hai , ap kon ho? 
+every time browser sends a request, server authenticates each time
+so on first go server sends a cookie string that's sent with every request form there on for authentication
+
+    FIRST TIME:         Browsr => REQUEST :: SERVER => RESPONSE + COOKIE
+    SECIND ONWARDS:     Browser => REQUEST + COOKIE :: SERVER =>RESPONSE
+
+
+
+-> setting cookies  
+-> bcrypt for password encryp and decryp
+    CONCEPT:
+    - first you generate salt , ie random string
+    - then you create a hash, ie twisted password
+    - then you mix salt with hash - giving encoded password
+-> jwt storing and extracting data     : jsonwebtoken 

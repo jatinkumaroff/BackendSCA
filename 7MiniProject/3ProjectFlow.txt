@@ -1,0 +1,12 @@
+create all mentioned in the 2ServerFlow.txt
+
+in the EJS FILE:
+    add script from tailwind css(idk why)
+    create a BIG DIV:
+        1. FROM THING HAVING : 
+                INPUT TITLE
+                INPUT DESCRIPTION
+                SUBMIT BUTTON
+        2. CARDS THING HAVING :
+                SAVED TEXTS- slides horizontally 
+                These are save in a "files" folder , (we'll use file system, so import fs module)

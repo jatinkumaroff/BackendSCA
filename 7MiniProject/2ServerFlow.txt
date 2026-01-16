@@ -1,0 +1,24 @@
+install express
+install nodemon
+install ejs
+
+require express
+require path
+
+app.use: json, url
+app.use: express.static(files) => path.join => __dirname(current folder), public(folder with static files)
+app.set => view engines to ejs
+
+ROUTING => in callbakc=> routing : ejs file
+
+PORT DEFINE
+
+
+
+
+PROJECT:::
+
+1. TITLE INPUT FIELD
+2. DESCRIPTION OF THE TITLE INPUT FIELD
+3. CREATE BUTTON THAT ADDS THE TASK
+4. CARDS IN ROW, THAT CAN BE SCROLLED HORIZONTALLY , INCLUDES ALL THE ADDED TASKS

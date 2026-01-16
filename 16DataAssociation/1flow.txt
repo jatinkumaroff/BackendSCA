@@ -1,0 +1,13 @@
+situation: there are multiple lists on product sold on amazon
+    1. list of prods sold by us
+    2. list of crores of prods listed on amazon
+
+    referencing : keeping just id 
+    embedding   : keeping all data 
+
+
+
+HERE IN CODE, WE HAVE: USER AND POSTS
+
+    USER: have post:Array => array of ID's
+    POST: have userId and post data

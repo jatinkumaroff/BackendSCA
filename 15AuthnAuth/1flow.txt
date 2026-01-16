@@ -1,0 +1,9 @@
+CREATE USER ACCOUNT:
+    mongoose setup
+    schema
+    model create
+    usercreate ->  password:hash
+    jwt token ->   cookie:send to frontend
+
+    login -> token ->decrypt ->email
+    

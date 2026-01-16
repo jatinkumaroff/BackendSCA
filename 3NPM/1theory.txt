@@ -1,0 +1,19 @@
+//  MODULE & PACKAGES:
+// node js core me jo installed ata hai vo => MODULE
+// node js core me jo installed NAHI aata vo => PACKAGE
+
+// INSTALLING AND UNINSTALLING:
+// INSTALLING=> TERMINAL pe : npm i packageKaNaam   -> latest version by default
+// INSTALLING=> TERMINAL pe : npm i packageKaNaam@version - if a particular version is req
+// UNINSTALLING=> TERMINAL pe : npm uninstall packageKaNaam
+/* on installig , package gets added in: package.json-> dependencies; */
+
+// DEPENDENCIES AND DEVDEPENDENCIES:
+// DEPENDENCIES : main packages and packages on which main are dependepnt
+// DEVDEPENDENCIES : packages used in development, but not after deployment   :
+
+// DEVDEPENDECIES INSTALL : "npm i PackageName --save-dev"
+
+
+// SCRIPTS: scripts in package.json is like a table in which if: "haha: "node ./script.js""
+//now we run "npm haha" -> it will auto run "node ./script.js"  

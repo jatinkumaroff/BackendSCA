@@ -1,0 +1,15 @@
+DATABASE Consist of:
+    APPLICATION SERVER
+    DATABASE SERVER
+
+
+DATABASE CONSIST OF:
+     |==>COLLECTION 
+         |==>Document
+
+what type of code does in database:
+CODE                            DATABASE
+--------------------------------------
+mongoose.connect->              database create
+mongoose.model  ->              collection create
+CREATE          ->              document
